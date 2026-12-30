@@ -1,15 +1,16 @@
 # ToonAI Studio
 
-Offline-first Android cartoon animation studio prototype.
+An Android WebView-based cartoon scene studio prototype.
 
-## Project status
-The Android source archive is prepared separately, but the APK has **not yet been built or device-tested**. Current export is WebM, not MP4. Native llama.cpp integration requires the upstream llama.cpp source and Android NDK/CMake.
+## Included in this build
+- Bengali story prompt and offline template-based three-scene outline.
+- Animated 2D canvas preview with Mina, Raju, Jinn and Pori.
+- Play/pause and scene switching.
+- Canvas recording via Web MediaRecorder.
+- Android MediaStore save bridge to Downloads/ToonAIStudio (WebM).
 
-## Build requirements
-- JDK 17
-- Android SDK platform 35
-- Android NDK 26.1.10909125
-- CMake 3.22.1
-- Gradle 8.7
+## Important limitations
+This is **not yet a full AI cartoon generator**. It does not include llama.cpp inference, a Bengali TTS model, trained character animation, or MP4/H.264 encoding. Scene outlines use local templates. The current video export is WebM, not MP4.
 
-The Android project files must be committed at the repository root before the CI workflow can build an APK.
+## Build
+GitHub Actions workflow builds a debug APK with JDK 17, Android SDK 35 and Gradle 8.7. Open Actions and download the `ToonAIStudio-debug-apk` artifact after a successful run.
